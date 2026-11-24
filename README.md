@@ -11,9 +11,6 @@ This **Design Patterns** repository is built to implement and document classic o
   - [1. Creational Design Patterns](#1-creational-design-patterns)
   - [2. Structural Design Patterns](#2-structural-design-patterns)
   - [3. Behavioral Design Patterns](#3-behavioral-design-patterns)
-- [Repository Structure](#repository-structure)
-- [How to Run the Code](#how-to-run-the-code)
-- [References I Used](#references-i-used)
 
 ---
 
